@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn-primary {
+  background: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #45a049;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.section-title span {
+  color: #4CAF50;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Hover effects for cards and images */
+.hover-card {
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  cursor: pointer;
+}
+.hover-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+.hover-img {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  display: block;
+}
+.hover-img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* Slightly different effect for prominent hero image */
+.hero-image {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.hero-image:hover {
+  transform: scale(1.02) rotate(-2deg);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.18);
+}
+/* Arrow button show on hover */
+.arrow-btn {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hover-card:hover .arrow-btn {
+  opacity: 1;
+}
